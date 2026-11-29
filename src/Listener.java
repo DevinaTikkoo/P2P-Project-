@@ -25,8 +25,7 @@ public class Listener implements Runnable {
             while (running) {
                 Socket socket = serverSocket.accept();
                 connectionManager.trackSocket(socket);
-                System.out.println("Accepted connection from "
-                        + socket.getRemoteSocketAddress());
+                System.out.println("Accepted connection from " + socket.getRemoteSocketAddress());
                 Thread connectionThread = new Thread(() -> {
                     PeerConnection connection = null;
                     boolean registered = false;
