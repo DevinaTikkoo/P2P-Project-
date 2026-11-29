@@ -33,7 +33,7 @@ All commands given should be from the **project root**, where `Common.cfg` and `
 
 For testing on one computer, use `localhost` with a different port for each peer. For multiple computers, update `PeerInfo.cfg` to use hostnames or IP addresses reachable from the other machines. Use the same configuration on every machine.
 
-Place both `cfg` files into the project root. 
+Place both `cfg` files into the project root.
 
 ### 2. Place the original file
 
@@ -48,7 +48,7 @@ P2P-Project/
 └── src/
 ```
 
-In the case of the project config
+In the case of the project config, extract the .cfg files and all peer directories (1001, 1002, etc.) into the project root. 
 
 ### 3. Compile
 
@@ -72,7 +72,7 @@ Start the peers in the order given in `PeerInfo.cfg`, each in a separate termina
 sh run.sh {peerID}
 ```
 
-For example, in the terminal for peer 1, run 
+For example, in the terminal for peer 1, run
 
 ```sh
 sh run.sh 1001
@@ -103,7 +103,7 @@ java -cp out MessageProtocolTest
 
 This checks the protocol messages, bidirectional communication, and concurrent messaging.
 
-## Tests Performed 
+## Tests Performed
 
 We tested six peers on one Windows computer, using one initial seed and five downloaders. Both of these transfers produced matching SHA-256 hashes for all six copies:
 
@@ -112,7 +112,7 @@ We tested six peers on one Windows computer, using one initial seed and five dow
 | `transfer_test.bin` (generated test data)    | 20,971,717 bytes | 16,384 bytes |     6 |
 | `tree.jpg` (course-provided large test file) | 24,301,474 bytes | 16,384 bytes |     6 |
 
-To verify the hashes, we used the following command. 
+To verify the hashes, we used the following command.
 
 ```powershell
 1001..1006 | ForEach-Object {
@@ -121,9 +121,9 @@ To verify the hashes, we used the following command.
 }
 ```
 
-The logs also showed optimistic-neighbor selections and corresponding unchoke messages. 
+The logs also showed optimistic-neighbor selections and corresponding unchoke messages.
 
-## Repository Structure 
+## Repository Structure
 
 ```text
 P2P-Project/
