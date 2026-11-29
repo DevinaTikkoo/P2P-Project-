@@ -11,6 +11,7 @@ target/
 # Runtime-generated files
 peer_[0-9]*/
 log_peer_*.log
+test-results/
 
 # Large/provided test data
 tests/

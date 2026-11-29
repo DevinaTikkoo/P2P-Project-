@@ -11,7 +11,7 @@ public class FileManager {
     private final Path filePath;
     public FileManager(CommonConfig config, int peerId) {
         this.config = config;
-        this.peerDirectory = Paths.get("peer_" + peerId);
+        this.peerDirectory = Paths.get(String.valueOf(peerId));
         this.filePath = peerDirectory.resolve(config.getFileName());
     }
     public void initializeStorage(boolean hasFile) throws IOException {
